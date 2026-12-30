@@ -1,1 +1,16 @@
 /* font-family: "League Spartan", sans-serif;*/
+
+
+.navbar-lmda {
+  --bs-navbar-color: #621818;
+  --bs-navbar-hover-color: #5e5959;
+  --bs-navbar-active-color: #621818;
+  background-color: #e8e8e8; /* color de fondo para el navbar*/
+  font-family: "Inter", sans-serif; 
+}
+
+footer{
+    font-family: "Inter", sans-serif;
+    color: #979797;
+    background-color: #5e5959;
+}
